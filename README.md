@@ -1,6 +1,6 @@
 ﻿# ControlSquare
 
-This project enables Bluetooth connectivity with the Elite Square device, allowing you to subscribe to button press notifications and simulate keyboard shortcuts in indoor cycling applications such as Zwift, MyWhoosh, and TrainingPeaks Virtual.
+This project enables Bluetooth connectivity with the Elite Square device, allowing you to subscribe to button press notifications and simulate keyboard shortcuts in indoor cycling applications such as Zwift, Rouvy, MyWhoosh, and TrainingPeaks Virtual.
 
 Currently, the Elite Square device only allows steering control in Zwift using the X and Circle buttons, while the remaining buttons have no functionality. This Python script extends the device's capabilities by enabling all buttons to be used for menu navigation and other controls.
 
@@ -9,6 +9,7 @@ Currently, the Elite Square device only allows steering control in Zwift using t
 - Python 3.7+
 - bleak>=0.21.0
 - pynput>=1.7.6
+- pydirectinput>=1.0.4 (Windows)
 - Windows 11 (tested and verified)
 
 ## Installation
